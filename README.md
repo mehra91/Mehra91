@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm full stack Developer
+I'm full stack Developer|| Mern Stack Developer
 
 
 ## 🌐 Socials:
